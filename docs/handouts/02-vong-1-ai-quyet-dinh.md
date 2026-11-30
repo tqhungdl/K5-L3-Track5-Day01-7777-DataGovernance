@@ -12,4 +12,4 @@ Bài kiểm tra một dòng: *việc này đặt ra điều phải làm, hay thi
 | 2 | Một đối tác bảo hiểm xin dữ liệu chuyến đi của khách để thiết kế gói bảo hiểm chuyến đi. | Có được lấy dữ liệu không để phân tích không? | M | Trưởng khối vận hành |
 | 3 | Data Engineering xóa log ứng dụng cũ hơn 2 năm để tiết kiệm dung lượng. Con số 2 năm do chính nhóm này chọn. | | | |
 | 4 | Nhóm Định giá muốn huấn luyện lại mô hình gợi ý giá giờ cao điểm bằng dữ liệu chuyến đi 6 tháng gần nhất. | | | |
-| 5 | Nhóm Phân tích kinh doanh muốn công bố dashboard doanh thu theo kênh bản mới cho ban điều hành. | | | |
+| 5 | Nhóm Phân tích kinh doanh muốn công bố dashboard doanh thu theo kênh bản mới cho ban điều hành. | Bản Dashboard mới đã đủ chính xác để công bố cho giám đốc ban điều hành chưa, khớp với `gl_revenue_monthly` trong mức cho phép | G | Trưởng khối tài chính |
