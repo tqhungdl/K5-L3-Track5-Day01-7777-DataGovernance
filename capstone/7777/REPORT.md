@@ -14,8 +14,8 @@ Thay mọi chỗ trống bằng nội dung của nhóm. Mỗi kết luận trỏ
 Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
 
 - **Kết luận:** Nhóm dẫn đường đã thấy sai lệch quỹ đạo từ tháng 4/1999, nhưng không có quyết định chính thức về việc điều tra và xử lý sai lệch trước khi tàu vào quỹ đạo (NASA, báo cáo 10/11/1999, tr. 18, 22).
-- **Con số đáng chú ý nhất:** Tàu mất ngày 23/9/1999. Nhóm ước thiệt hại trực tiếp khoảng 94–142 triệu USD; cách tính và giả định nằm ở câu 7.
-- **Đề nghị:** Kỹ sư hệ thống nhiệm vụ ký kết quả kiểm tra đơn vị AMD trước khi phần mềm mặt đất được dùng; quản lý nhiệm vụ chốt các bất thường quỹ đạo trước quyết định bay quan trọng.
+- **Con số đáng chú ý nhất:** Dấu hiệu bất thường đã được thấy khoảng 5 tháng trước khi tàu mất ngày 23/9/1999; thiệt hại trực tiếp ước 94–142 triệu USD, cách tính và giả định nằm ở câu 7.
+- **Đề nghị:** Kỹ sư hệ thống nhiệm vụ ký kết quả kiểm tra đơn vị AMD trước khi phần mềm mặt đất được dùng cho mốc vận hành kế tiếp, trước ngày đến của Mars Polar Lander (3/12/1999); quản lý nhiệm vụ chốt các bất thường quỹ đạo trước quyết định bay quan trọng.
 
 ## Dòng thời gian
 
@@ -89,8 +89,10 @@ Báo cáo không ghi ngày phần mềm bắt đầu xuất sai đơn vị, nên
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-Nhóm tạm chọn **Thẻ 1 – kiểm tra đơn vị AMD**. Chi phí ước tính 6.000 USD, cao hơn Thẻ 3 (4.400 USD), nhưng Thẻ 1 chặn dữ liệu sai trước khi vào mô hình. Thẻ 3 chỉ buộc nhóm xử lý bất thường theo quy trình. Các con số là giả định ở Phần B; nhóm cần chốt lựa chọn này trước khi trình bày.
+Nhóm đề cử **Thẻ 1 — Xác nhận đơn vị xung lực ở giao diện AMD**. Tiêu chuẩn của nhóm là thẻ phải chặn được lỗi gây hậu quả: Thẻ 1 chặn ngay tại nguồn, trước khi tệp AMD sai đơn vị kịp vào hệ thống tính quỹ đạo, nên sự cố không có cơ hội xảy ra, với chi phí 6.000 USD. Thẻ 3 dù rẻ nhất (4.400 USD) không đáp ứng tiêu chuẩn: nó chỉ buộc bất thường đang mở phải thành quyết định, còn trong sự cố thật bất thường chưa từng được mở. Thẻ 2 chặn được nhưng đắt hơn (13.000 USD) và là lớp phòng thủ thứ hai; nhóm chấp nhận rủi ro còn lại ở lớp này vì Thẻ 1 đã chặn sớm hơn. Giới hạn của Thẻ 1: nó không phát hiện sai lệch khi bay — nếu lỗi lọt qua giao diện bằng con đường khác, vẫn cần lớp đối chiếu như Thẻ 2; nhóm ghi đây là rủi ro còn lại được chấp nhận.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 | ------------ | ----------------------- | --- | ------------------------ |
-| Thử đầu cuối đơn vị `lbf·s`/`N·s` và chặn tệp AMD sai đặc tả | Kỹ sư hệ thống nhiệm vụ | Trước bản phát hành phần mềm mặt đất tiếp theo | Cao |
+| Ban hành bộ kiểm tra đơn vị cho tệp AMD, đưa vào kiểm thử phát hành phần mềm (Thẻ 1) | Kỹ sư hệ thống nhiệm vụ | trước mốc đến của Mars Polar Lander (3/12/1999) | Cao |
+| Đưa job đối chiếu vận tốc sau mỗi lần AMD vào giám sát quỹ đạo (Thẻ 2) | Trưởng nhóm dẫn đường | trước lần hiệu chỉnh quỹ đạo đầu tiên của nhiệm vụ kế tiếp | Vừa |
+| Cấu hình chuyển cấp ISA quá 24 giờ và khóa quyết định bay khi thiếu chữ ký (Thẻ 3) | Quản lý nhiệm vụ | trước mốc vào quỹ đạo của nhiệm vụ kế tiếp | Vừa |
