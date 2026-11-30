@@ -12,6 +12,6 @@ Với mỗi thẻ, ghi: thiếu **một người, một quy tắc hay một bư�
 
 | Ca | Thiếu gì | Chuỗi đứt ở đâu | Bằng chứng trong thẻ |
 |---|---|---|---|
-| Tàu sao Hỏa | | | |
+| Tàu sao Hỏa | Đồng thuận trong đơn vị của dữ liệu | Ở việc giao tiếp thống nhất đơn vị của dữ liệu | "Những người thấy trao đổi qua email; vấn đề không vào quy trình xử lý bất thường chính thức" |
 | London Whale | | | |
 | Robodebt | | | |
