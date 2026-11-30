@@ -3,7 +3,7 @@
 Thay mọi chỗ trống bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** 7777
-- **Thành viên:** …
+- **Thành viên:** Trần Quang Hưng, Nguyễn Tiến Đạt, Võ Sỹ Thái Sơn
 - **Ca được giao:** Mars Climate Orbiter (NASA, 1999)
 
 > [!TIP]
@@ -32,12 +32,12 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 | # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng) |
 |---|---|---|---|
-| 1 | Tóm tắt sự cố trong một câu | … | … |
-| 2 | Lỗi gì tồn tại? | … | … |
-| 3 | Ai đã thấy, khi nào? | … | … |
+| 1 | Tóm tắt sự cố trong một câu | Vào ngày 23/9/1999, Mars Climate Orbiter khởi động động cơ để vào quỹ đạo Sao Hỏa lúc 09:00:46 UTC, mất tín hiệu lúc 09:04:52 UTC, sớm hơn dự kiến 49 giây, và các nỗ lực khôi phục liên lạc đến ngày 25/9 đều thất bại. | Các dòng cuối trang 13 |
+| 2 | Lỗi gì tồn tại? | Lỗi đã xảy ra là hệ thống "Small Forces" đã không sử dụng hệ thống đơn vị mét. | Đoạn MCO Root Cause của phần 4 trang 16 |
+| 3 | Ai đã thấy, khi nào? | Đội thực thi sứ mệnh đã phát hiện, vào ngày 23/9/1999 | Trang 22 |
 | 4 | Quyết định nào đã không được ra? | … | … |
 | 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | … | … |
-| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … |
+| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | Chính sách không ai thực thi | Trang 22 |
 | 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | … | … |
 
 ## Phần B · Thẻ kiểm soát
