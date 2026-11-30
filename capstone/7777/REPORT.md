@@ -1,25 +1,16 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Thay mọi chỗ trống bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
-
 - **Nhóm:** 7777
 - **Thành viên:** Trần Quang Hưng, Nguyễn Tiến Đạt, Võ Sỹ Thái Sơn
 - **Ca được giao:** Mars Climate Orbiter (NASA, 1999)
 
-> [!TIP]
-> **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
-
-## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
-
-Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
+## Tóm tắt cho lãnh đạo
 
 - **Kết luận:** Nhóm dẫn đường đã thấy sai lệch quỹ đạo từ tháng 4/1999, nhưng không có quyết định chính thức về việc điều tra và xử lý sai lệch trước khi tàu vào quỹ đạo (NASA, báo cáo 10/11/1999, tr. 18, 22).
 - **Con số đáng chú ý nhất:** Dấu hiệu bất thường đã được thấy khoảng 5 tháng trước khi tàu mất ngày 23/9/1999; thiệt hại trực tiếp ước 94–142 triệu USD, cách tính và giả định nằm ở câu 7.
 - **Đề nghị:** Kỹ sư hệ thống nhiệm vụ ký kết quả kiểm tra đơn vị AMD trước khi phần mềm mặt đất được dùng cho mốc vận hành kế tiếp, trước ngày đến của Mars Polar Lander (3/12/1999); quản lý nhiệm vụ chốt các bất thường quỹ đạo trước quyết định bay quan trọng.
 
 ## Dòng thời gian
-
-Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Khoảng cách giữa "bắt đầu" và "phát hiện" là thời gian phát hiện; ghi rõ nó.
 
 | Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn |
 |---|---|---|---|
@@ -87,9 +78,7 @@ Báo cáo không ghi ngày phần mềm bắt đầu xuất sai đơn vị, nên
 
 ## Đề xuất của nhóm
 
-Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
-
-Nhóm đề cử **Thẻ 1 — Xác nhận đơn vị xung lực ở giao diện AMD**. Tiêu chuẩn của nhóm là thẻ phải chặn được lỗi gây hậu quả: Thẻ 1 chặn ngay tại nguồn, trước khi tệp AMD sai đơn vị kịp vào hệ thống tính quỹ đạo, nên sự cố không có cơ hội xảy ra, với chi phí 6.000 USD. Thẻ 3 dù rẻ nhất (4.400 USD) không đáp ứng tiêu chuẩn: nó chỉ buộc bất thường đang mở phải thành quyết định, còn trong sự cố thật bất thường chưa từng được mở. Thẻ 2 chặn được nhưng đắt hơn (13.000 USD) và là lớp phòng thủ thứ hai; nhóm chấp nhận rủi ro còn lại ở lớp này vì Thẻ 1 đã chặn sớm hơn. Giới hạn của Thẻ 1: nó không phát hiện sai lệch khi bay — nếu lỗi lọt qua giao diện bằng con đường khác, vẫn cần lớp đối chiếu như Thẻ 2; nhóm ghi đây là rủi ro còn lại được chấp nhận.
+Nhóm chọn **Thẻ 1 – kiểm tra đơn vị tệp AMD** vì thẻ này chặn lỗi trước khi dữ liệu vào mô hình quỹ đạo. Chi phí ước tính là 6.000 USD. Thẻ 3 rẻ hơn (4.400 USD) nhưng chỉ buộc xử lý những bất thường đã được ghi nhận; trong vụ này, nhóm đã không mở phiếu ISA. Thẻ 2 (13.000 USD) giúp phát hiện lỗi khi tàu đang bay, nên vẫn cần nếu lỗi lọt qua bước kiểm tra giao diện.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 | ------------ | ----------------------- | --- | ------------------------ |

@@ -6,19 +6,13 @@
 
 ## Thành viên và phân công
 
-Điền một dòng cho mỗi thành viên. Dùng vai trò đã thống nhất trong [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) và ghi rõ phần việc mỗi người phụ trách.
-
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | Trần Quang Hưng | 2A202603767 | Trưởng nhóm, steward dữ liệu (nhóm cần xác nhận) | Phần A câu 1, 2, 3, 6 và cột bằng chứng. |
-| 2 | Nguyễn Tiến Đạt | 2A202603752 | Phụ trách quyền riêng tư, rủi ro AI (nhóm cần xác nhận) | Phần A câu 4, 5, 7. |
-| 3 | Võ Sỹ Thái Sơn | 2A202603623 | Người trình bày (nhóm cần xác nhận) | Phần B: ba thẻ kiểm soát và phần tính chi phí. |
+| 1 | Trần Quang Hưng | 2A202603767 | Trưởng nhóm | Phần A câu 1, 2, 3, 6 và cột bằng chứng. |
+| 2 | Nguyễn Tiến Đạt | 2A202603752 | Steward dữ liệu, người trình bày | Phần A câu 4, 5, 7. |
+| 3 | Võ Sỹ Thái Sơn | 2A202603623 | Phụ trách quyền riêng tư, rủi ro AI | Phần B: ba thẻ kiểm soát và phần tính chi phí. |
 
 ## INDIVIDUAL
-
-Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình. Nêu một việc cụ thể bạn đã làm và một điều bạn học được từ ca của nhóm.
-
-Phần dưới là bản nháp dựa trên nội dung các thành viên đã làm trong `REPORT.md`; từng người đọc lại trước khi nộp.
 
 ### Trần Quang Hưng
 
