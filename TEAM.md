@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 01
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** 7777
+- **Lớp** E305
 - **Ca được giao**
 
 ## Thành viên và phân công
@@ -10,8 +10,9 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Trần Quang Hưng | 2A202603767 | | |
+| 2 | Nguyễn Tiến Đạt | 2A202603752 | | |
+| 3 | Võ Sỹ Thái Sơn | 2A202603623 | | |
 
 ## INDIVIDUAL
 
