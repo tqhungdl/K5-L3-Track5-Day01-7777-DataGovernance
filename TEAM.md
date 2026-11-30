@@ -2,7 +2,7 @@
 
 - **Tên nhóm** 7777
 - **Lớp** E305
-- **Ca được giao**
+- **Ca được giao** Mars Climate Orbiter
 
 ## Thành viên và phân công
 
